@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At dimension two the sequence alternates zero and one. At the first full cycle the remainder returns to zero.",
+      "clause": "cyclic-directive",
+      "conclusion": "Remainders start at zero and cycle through all the alphabet letters in order, defining the stated infinite directive word.",
+      "definitions": "The finite type contains the residues from zero through one less than the dimension, with one directive symbol at each position.",
+      "dependencies": "The definition uses natural remainder and its bound. The root and word witnesses are introduced after the universal dimension.",
+      "hypotheses": "The lower bound of two establishes positivity for taking the remainder and provides at least two alphabet letters.",
+      "nonvacuity": "For every allowed dimension, remainder and its strict bound supply a valid letter at every position.",
+      "quantifiers": "The universal natural dimension with the lower bound ranges over exactly the integers allowed by the source. Each nonnegative position has a specified directive letter.",
+      "scope_and_credit": "Peltomäki specifies the dimension and the full cyclic directive word on page seven after Definition Three dot Four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The central word at index zero is empty. Zero-based indexing shifts the paper’s central word and directive indices down by one.",
+      "clause": "palindromic-prefixes",
+      "conclusion": "The prefix equations identify the limit with the standard word because the nested central prefixes have unbounded length.",
+      "definitions": "The local closure predicate requires the prefix relation, equality with the reversal and minimal length among all palindromic extensions.",
+      "dependencies": "List prefix, reversal and length express closure. The factor at start zero expresses the prefix of the resulting standard word.",
+      "hypotheses": "Each step adds exactly one directive letter before taking the right closure. The sequence begins with the empty list.",
+      "nonvacuity": "Appending a word’s reversal provides a palindromic extension. A shortest extension exists and is unique because each position is determined by the prefix or its reversal.",
+      "quantifiers": "Both the closure condition and the prefix condition hold at every nonnegative index for the same central sequence and standard word.",
+      "scope_and_credit": "The construction is Peltomäki’s standard episturmian word construction in the opening of Section Three on pages four and five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the empty factor any start suffices. Every positive factor length and every nonnegative start are also included.",
+      "clause": "subshift-membership",
+      "conclusion": "The quantified factor equality gives inclusion of the candidate’s factor language in the factor language of the standard word.",
+      "definitions": "A factor is the list of letters at consecutive positions starting at the given index, one for each element of the initial range of indices.",
+      "dependencies": "This condition uses the same standard word as the palindromic prefix clauses and the same candidate as the exponent clause.",
+      "hypotheses": "The candidate and the standard word are both sequences on the same finite alphabet and start at a nonnegative index.",
+      "nonvacuity": "The standard word itself is a member because every factor occurs at its original start. Attainment still demands the particular exponent.",
+      "quantifiers": "For each start and length in the proposed right-infinite word there is an occurrence in the same standard word.",
+      "scope_and_credit": "Section Two on page four defines the generated subshift by factor language inclusion. The paragraph on page forty-one uses that subshift.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The reciprocal power sum is the dimension at one and is strictly below one at two. The positive root lies between one and two.",
+      "clause": "positive-root",
+      "conclusion": "Moving the sum to the left gives the paper’s polynomial, and strict decrease of the reciprocal power sum singles out its positive root.",
+      "definitions": "The finite sum ranges over exponents from zero through one less than the dimension, exactly the lower-degree monomials in the source.",
+      "dependencies": "Only real arithmetic and the specified finite sum are needed to interpret the root. The same real is used in the exponent equality.",
+      "hypotheses": "Strict positivity permits division by the root raised to the dimension. The lower bound on the dimension makes the reciprocal power sum at one greater than one.",
+      "nonvacuity": "Continuity gives a root between one and two. The strict decrease guarantees uniqueness and makes the denominator in the exponent strictly positive.",
+      "quantifiers": "Each allowed dimension has its own positive real root, used in the equality for the witness at that dimension.",
+      "scope_and_credit": "Definition Six dot Fourteen on page forty names this positive real root the Bonacci constant.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The initial word may be empty, the exponent may equal one, and the block need only be nonempty. The denominator is always positive.",
+      "clause": "admissible-prefix-ratios",
+      "conclusion": "The real quotient uses the entire prefix length as numerator and the initial word plus one block length as denominator. The quotient is at least the threshold.",
+      "definitions": "The three natural lengths describe the initial word, the repeated block and the entire repeated segment. Modular indexing gives exactly a finite prefix of repetitions of the block.",
+      "dependencies": "The admissibility test uses the candidate’s letters only. The following supremum lifts the real thresholds to extended reals to allow an unbounded set.",
+      "hypotheses": "The block length is positive and the repeated segment includes at least one full block, as required for a fractional exponent at least one.",
+      "nonvacuity": "For any length bound a repeated segment of one letter preceded by a sufficiently long initial word gives quotient one, so the threshold set is nonempty.",
+      "quantifiers": "A single real threshold is tested against every natural length bound, allowing a new prefix decomposition at each bound.",
+      "scope_and_credit": "Definition One dot One on page three supplies the ratio and threshold quantifiers. Section Two on page four supplies the fractional power convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The finite right-hand side excludes an infinite exponent for the witness. The denominator is positive at the unique root for every allowed dimension.",
+      "clause": "exact-attainment",
+      "conclusion": "The target asserts equality to two plus the reciprocal of the Bonacci constant raised to the dimension minus the constant, with the subtraction inside the denominator.",
+      "definitions": "The supremum in the extended reals is over the images of the admissible real thresholds. Its required value is the image of the real displayed in the paper.",
+      "dependencies": "The equality uses the root from the polynomial clause, the same subshift witness as the factor clause and the thresholds defined by arbitrarily long prefixes.",
+      "hypotheses": "The witness is in the generated subshift. The source sentence ranges over that subshift without imposing an intercept condition.",
+      "nonvacuity": "The subshift and threshold set are nonempty by the preceding clauses. The existence of an element with the specified exact value is the outstanding mathematical obligation.",
+      "quantifiers": "For every allowed dimension there exists a candidate word satisfying both the factor condition and the equality. The threshold supremum is taken for that same word.",
+      "scope_and_credit": "The paragraph immediately after the proof of Lemma Six dot Sixteen on page forty-one is Peltomäki’s exact attainment conjecture. The lemma supplies a conditional lower bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8fd589c6a6a6559558c3034b0b10d188ccefda272bd2383636851399629c8ea8",
+  "repository": "lean4human/L4H-20261212-002507-BD09-BonacciSubshiftsAttainTheConjecturedDiophantineExponent",
+  "reviewer_operation": "site-review-ea85VUY58Z4u_RHIxIj8V4V-FjsugH8Q39KSmEEAek8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Peltomäki’s complete conjecture paragraph asks for one member of each Bonacci subshift with the stated exact Diophantine exponent. The audit covers the dimension, cyclic directive, standard word, subshift, positive root, prefix decompositions and ratio, and the final extended real equality. The bounding conditions of the preceding lemma belong to the lemma. Conjecture Eight dot Four asks about finiteness for aperiodic episturmian words and is registered separately.",
+  "source_digest": "9904ab1e5b280f2d5c168542e066c4d3b2d5ef556a73c8a9690734b717cb97eb",
+  "target_id": "proposition"
+}
