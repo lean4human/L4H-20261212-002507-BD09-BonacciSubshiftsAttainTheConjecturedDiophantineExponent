@@ -24,6 +24,30 @@
           "value": "这一猜想若成立，就能确定一个在每个多步斐波那契子移位的丢番图指数集合中实际达到的值。"
         }
       },
+      "review": {
+        "boundary_cases": "The Fibonacci case is included at dimension two. Empty factors and empty initial words are permitted. Fractional powers include exponent one and demand a strictly positive block length.",
+        "correspondence": {
+          "conclusion": "The witness exponent is exactly two plus the reciprocal of the difference between the designated power of the Bonacci constant and that constant.",
+          "correspondence": "The lower bound on the natural dimension, palindromic limit, factor inclusion, unique positive polynomial root and extended real supremum encode the stated existential equality.",
+          "definitions": "Definition One dot One and Section Two define the exponent, fractional powers and factor language. Section Three fixes the standard word construction and cyclic directive. Definition Six dot Fourteen fixes the constant.",
+          "hypotheses": "The dimension is an integer at least two. The words are right-infinite and share the specified alphabet. The target asks for a witness whose finite factors occur in the standard word.",
+          "reviewer": "site-review-ea85VUY58Z4u_RHIxIj8V4V-FjsugH8Q39KSmEEAek8",
+          "scope": "The witness can be chosen separately for each dimension from its whole Bonacci subshift. The preceding lemma treats an intercept condition and a lower bound.",
+          "source_statement": "The paragraph immediately after the proof of Lemma Six dot Sixteen on page forty-one asks for one word attaining the specified exponent in every Bonacci subshift."
+        },
+        "dependencies": "The target uses Mathlib and local definitions. Interpretation follows Definition One dot One, Sections Two and Three, Definition Six dot Fourteen and the conjecture paragraph following Lemma Six dot Sixteen.",
+        "domains": "Dimensions and positions are natural numbers with dimension at least two. Finite factors are lists on the integer alphabet and right-infinite words are sequences on that alphabet. Thresholds are real and the supremum is extended real.",
+        "evidence": {
+          "audit_sha256": "9850262358e11eee7ada57916a90db79c90fb93ebfa0c170549c4e8f1ce4bab1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8fd589c6a6a6559558c3034b0b10d188ccefda272bd2383636851399629c8ea8"
+        },
+        "nonvacuity": "The directive is defined at every position, shortest palindromic extensions exist and grow, and the standard word is in its own subshift. The constant is uniquely determined between one and two. Exact attainment remains the conjecture.",
+        "preparer": "site-publication-823f79cd9bd4d6c28a3bb32263cdbb95050c1d4f",
+        "reviewer": "site-review-ea85VUY58Z4u_RHIxIj8V4V-FjsugH8Q39KSmEEAek8",
+        "source_sha256": "9904ab1e5b280f2d5c168542e066c4d3b2d5ef556a73c8a9690734b717cb97eb",
+        "target_digest": "64dfbafc8350655366aa62dfbd93cd437c2e4019fdca363fcdf7b746e2ca32eb"
+      },
       "source": {
         "authors": [
           "Jarkko Peltomäki"
@@ -34,7 +58,7 @@
         "revision": "823f79cd9bd4d6c28a3bb32263cdbb95050c1d4f",
         "sha256": "9904ab1e5b280f2d5c168542e066c4d3b2d5ef556a73c8a9690734b717cb97eb"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "64dfbafc8350655366aa62dfbd93cd437c2e4019fdca363fcdf7b746e2ca32eb"
     }
   }
